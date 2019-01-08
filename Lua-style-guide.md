@@ -9,7 +9,7 @@ Roughly following a template provided by [airbnb/javascript](https://github.com/
   1. [Tables](#tables)
   1. [Strings](#strings)
   1. [Functions](#functions)
-  1. [Classes & Constructors](#classes--constructors)
+  1. [Classes](#classes)
   1. [Variables](#variables)
   1. [Comparison Operators & Equality](#comparison-operators--equality)
   1. [Blocks](#blocks)
