@@ -29,6 +29,20 @@ Roughly following a template provided by [airbnb/javascript](https://github.com/
   <a name="types--example-rule"></a><a name="1.1"></a>
   - [1.1](#types--example-rule) Rule description goes here. `example-rule-tag`
 
+    - `string`
+    - `number`
+    - `boolean`
+    - `nil`
+    - `function`
+    - `thread`
+    - `table`
+    - `userdata`
+    <br>
+
+    ```lua
+    -- ...
+    ```
+
 **[⬆ back to top](#table-of-contents)**
 
 ## References
@@ -42,6 +56,16 @@ Roughly following a template provided by [airbnb/javascript](https://github.com/
 
   <a name="tables--example-rule"></a><a name="3.1"></a>
   - [3.1](#tables--example-rule) Rule description goes here. `example-rule-tag`
+
+    > Why? Explanation goes here.
+
+    ```lua
+    -- bad
+    -- ...
+
+    -- good
+    -- ...
+    ```
 
 **[⬆ back to top](#table-of-contents)**
 
