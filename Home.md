@@ -2,7 +2,7 @@ Welcome to the mtasa-resources wiki!
 
 # How to contribute to resources
 
-Before you do anything, please install [GitHub Desktop](http://desktop.github.com) and follow the [tutorial](https://github.blog/2019-10-02-get-started-easier-with-github-desktop-2-2)
+Before you do anything, please install [GitHub Desktop](http://desktop.github.com) and follow this [tutorial](https://github.blog/2019-10-02-get-started-easier-with-github-desktop-2-2).
 
 2. Delete your server `resources` folder (backup the stuff you want to keep)
 3. After you have installed it, [navigate here](https://github.com/multitheftauto/mtasa-resources), select "Fork" (top right)
